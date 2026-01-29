@@ -1,0 +1,1 @@
+This lab demonstrates the working, limitations, and performance characteristics of a monolithic application using a FastAPI-based fest management system. All features such as authentication, event listing, checkout, and user dashboards are implemented within a single codebase and deployed as one unit.
